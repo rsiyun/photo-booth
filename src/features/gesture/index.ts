@@ -1,0 +1,1 @@
+export { useTwoFingerGesture } from "./hooks/useTwoFingerGesture";
